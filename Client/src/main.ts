@@ -1,3 +1,4 @@
+import { provideZoneChangeDetection } from "@angular/core";
 /*
  * Client Management
  * Copyright (c) 2024-2026 Miloš Milinkov. All rights reserved.
@@ -9,5 +10,5 @@ import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';
 import { AppModule } from './app/app.module';
 
 
-platformBrowserDynamic().bootstrapModule(AppModule)
+platformBrowserDynamic().bootstrapModule(AppModule, { applicationProviders: [provideZoneChangeDetection()], })
   .catch(err => console.error(err));

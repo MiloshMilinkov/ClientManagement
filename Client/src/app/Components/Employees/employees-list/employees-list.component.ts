@@ -1,10 +1,12 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { Employee } from 'src/app/Models/employee.model';
 
 @Component({
-  selector: 'app-employees-list',
-  templateUrl: './employees-list.component.html',
-  styleUrls: ['./employees-list.component.scss']
+    selector: 'app-employees-list',
+    templateUrl: './employees-list.component.html',
+    styleUrls: ['./employees-list.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class EmployeesListComponent implements OnInit{
 
